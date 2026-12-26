@@ -65,6 +65,7 @@
 ffmpeg\
 ├── README.md           ← эта инструкция
 ├── transcribe.cmd      ← распознать всё из import в export (двойной щелчок или перетаскивание файлов)
+├── transcribe-ru.cmd   ← то же, но только русский язык (без автоопределения)
 ├── console.cmd         ← открыть PowerShell с уже активированным окружением
 ├── env.ps1             ← активация окружения в открытом окне PowerShell:  . .\env.ps1
 ├── env.cmd             ← активация окружения в открытом окне cmd:         call env.cmd
@@ -172,6 +173,7 @@ $path = @([Environment]::GetEnvironmentVariable('Path', 'User') -split ';' | Whe
 |---|---|
 | Двойной щелчок по `transcribe.cmd` | все файлы из `import` |
 | Перетащить файлы или папки на `transcribe.cmd` | перетащенные файлы |
+| Двойной щелчок или перетаскивание на `transcribe-ru.cmd` | то же, но язык всегда русский |
 | `transcribe.cmd -Language ru` в cmd или PowerShell | папка `import` с указанными параметрами |
 | `transcribe -Language ru` в окне `console.cmd` | то же, параметры дополняются клавишей Tab |
 | `powershell -ExecutionPolicy Bypass -File "<путь>\scripts\transcribe.ps1" -Language ru` | из любого места, планировщика заданий, других программ |
